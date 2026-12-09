@@ -16,6 +16,13 @@ This version of the connector requires OpCon version STS 20.7 or LTS 21.0 or gre
 
 ## 26
 
+### 26.4
+
+#### Fixes
+
+:eight_spoked_asterisk: **CON-2977**: CVE-2026-68497 upgraded jackson to version 2.18.11
+
+
 ### 26.3
 
 To implement update deployment to tag 26.3
@@ -25,7 +32,7 @@ To implement update deployment to tag 26.3
 
 #### Fixes
 
-:eight_spoked_asterisk: **CON-30489**: Fixed Java4Shell (CVE-2026-114938) in connector-webservices Docker image (JDK 25).  
+:eight_spoked_asterisk: **CON-3048**: Fixed Java4Shell (CVE-2026-114938) in connector-webservices Docker image (JDK 25).  
 - updated base image smaengineering.azurecr.io/unix-agent:26.0.0
   - updated JDK 25 to OpenJDK 25.0.5.1
   - updated UniX agent to version 26.0.0
